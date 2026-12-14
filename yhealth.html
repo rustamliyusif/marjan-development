@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<script>(function(d){d.className+=" js";var t;try{t=localStorage.getItem("theme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t)})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YHealth — Marjan Development</title>
+<meta name="description" content="YHealth addımları, marşrutları, yuxunu, çəkini və su qəbulunu izləyən, datanı yalnız telefonda saxlayan Android tətbiqidir.">
+<meta name="theme-color" content="#F5F4F0" id="themeColor">
+<meta property="og:title" content="YHealth — Marjan Development">
+<meta property="og:description" content="YHealth addımları, marşrutları, yuxunu, çəkini və su qəbulunu izləyən, datanı yalnız telefonda saxlayan Android tətbiqidir.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/logo.png">
+<link rel="icon" href="/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Məzmuna keç</a>
+
+<header class="header" id="header">
+  <div class="wrap">
+    <a href="/" class="brand" aria-label="Marjan Development — ana səhifə">
+      <img src="/logo.png" alt="" width="40" height="32">
+      <span class="brand-text"><b>marjan</b><small>DEVELOPMENT</small></span>
+    </a>
+    <div class="actions">
+    <button class="icon-btn theme-btn" id="themeBtn" type="button" aria-label="Qaranlıq rejimə keç">
+      <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menyunu aç" aria-expanded="false" aria-controls="nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path id="menuIcon" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    </div>
+    <nav class="nav" id="nav" aria-label="Əsas menyu">
+      <a href="/#startaplar">Startaplar</a>
+      <a href="/#haqqimizda">Haqqımızda</a>
+      <a href="/#elaqe" class="btn btn-coral">Əlaqə saxla</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="d-hero">
+  <div class="wrap">
+    <a class="crumb" href="/#startaplar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bütün startaplar</a>
+    <div class="d-head"><span class="num">03</span><span class="badge ver">v2.2.0</span></div>
+    <h1>YHealth</h1>
+    <p class="tag">Məxfiliyi önə qoyan sağlamlıq tətbiqi</p>
+    <p class="lead">Addımları, gəzinti marşrutlarını, yuxunu, çəkini və su qəbulunu izləyən Android tətbiqi. Bütün sağlamlıq datası yalnız telefonda qalır: hesab açmaq, bulud sinxronizasiyası və izləmə yoxdur.</p>
+    <div class="cta"><a href="https://github.com/rustamliyusif/yhealth/releases/latest" class="btn btn-ink" target="_blank" rel="noopener">APK yüklə <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a href="https://github.com/rustamliyusif/yhealth" class="btn btn-line" target="_blank" rel="noopener">GitHub <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <div class="stats"><div class="stat"><b>v2.2.0</b><span>Son versiya</span></div><div class="stat"><b>Android</b><span>Platforma</span></div><div class="stat"><b>AZ · EN</b><span>Dillər</span></div><div class="stat"><b>Oflayn</b><span>Data telefonda qalır</span></div></div>
+  </div>
+</section>
+
+<section class="d-section">
+  <div class="wrap d-split">
+    <div><p class="eyebrow">Problem</p><h2>Sağlamlıq datası şəxsidir.</h2></div>
+    <div class="prose"><p>Sağlamlıq tətbiqlərinin çoxu hesab açmağı tələb edir və addımından yuxuna qədər hər şeyi buluda göndərir.</p><p>YHealth əksini edir: <strong>addım, marşrut, yuxu, çəki və su datası telefondan çıxmır</strong>. Health Connect ilə mübadilə də telefonun daxilində baş verir.</p></div>
+  </div>
+</section>
+
+<section class="d-section section-white">
+  <div class="wrap">
+    <p class="eyebrow">Necə işləyir</p>
+    <h2 style="margin-top:12px">Arxa fonda, səssizcə.</h2>
+    <div class="steps"><div class="step reveal"><b>Quraşdır</b><span>APK faylını yüklə və quraşdır — hesab açmaq lazım deyil.</span></div><div class="step reveal"><b>İzlə</b><span>Addımlar telefonun sensoru ilə arxa fonda sayılır, telefon yenidən başlasa da davam edir.</span></div><div class="step reveal"><b>Təhlil et</b><span>Həftəlik hesabat, seriyalar və Coach Leo-nun məsləhətləri ilə irəliləyişini gör.</span></div></div>
+  </div>
+</section>
+
+<section class="d-section">
+  <div class="wrap">
+    <p class="eyebrow">Funksiyalar</p>
+    <h2 style="margin-top:12px">Hər şey bir tətbiqdə.</h2>
+    <div class="features"><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 4a2 2 0 1 0 0-.1M7 22l3-7 3 2v5M10 15l1-5 4 3 3-1M11 10l-3 1-1 3"/></svg><b>Addım sayğacı</b><span>Native foreground service ilə arxa fonda işləyir.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z"/></svg><b>Ana ekran widget-i</b><span>Addım halqası, məsafə, kalori və aktiv dəqiqələr.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7 6.3 8.4a8 8 0 1 0 11.4 0L12 2.7z"/></svg><b>Su</b><span>Bir toxunuşla +250/+500 ml, çəkiyə görə avtomatik hədəf.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 9-3 9h18s-3-2-3-9M13.7 21a2 2 0 0 1-3.4 0"/></svg><b>Ağıllı xatırlatmalar</b><span>Yalnız lazım olanda; sakit saatlar ayarlanır.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3 3 6v15l6-3 6 3 6-3V3l-6 3-6-3zM9 3v15M15 6v15"/></svg><b>GPS marşrut</b><span>Gəzinti və qaçışlar xəritədə yazılır, ekran sönəndə də.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><b>Yuxu</b><span>Yuxu qeydləri, orta müddət və rejim ardıcıllığı.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 21h14M6 7h12M6 7l-3 7a3 3 0 0 0 6 0L6 7zM18 7l-3 7a3 3 0 0 0 6 0l-3-7z"/></svg><b>Çəki və hədəflər</b><span>BMI, BMR/TDEE və təhlükəsiz tempdə hədəf planı.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg><b>Health Connect</b><span>Yuxu və çəki oxunur, addım və su yazılır.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zM14 2v6h6M8 13h8M8 17h5"/></svg><b>Hesabat və ixrac</b><span>Həftəlik PDF hesabat, JSON ehtiyat nüsxə və CSV ixracı.</span></div></div>
+  </div>
+</section>
+
+<section class="d-section section-white">
+  <div class="wrap d-split">
+    <div><p class="eyebrow">Coach Leo</p><h2>Oflayn şəxsi məşqçi</h2></div>
+    <div><div class="prose"><p>Coach Leo 25-dən çox mövzuda məsləhət verən, tam oflayn işləyən köməkçidir. Cavablarında istifadəçinin <strong>son 7 günlük</strong> addım, yuxu və çəki datasından istifadə edir.</p><p>Təhlükəli mövzularda həkimə yönləndirir. Ana ekranda isə gündəlik dataya uyğun “günün məsləhəti” göstərilir.</p></div></div>
+  </div>
+</section>
+<section class="d-section">
+  <div class="wrap">
+    <p class="eyebrow">Ekranlar</p>
+    <h2 style="margin-top:12px">Tətbiqdən görüntülər</h2>
+    <div class="gallery">
+      <img class="reveal" src="/img/yhealth/coach.jpg" alt="Coach Leo söhbət ekranı" loading="lazy" width="1280" height="720">
+      <img class="reveal" src="/img/yhealth/route.jpg" alt="GPS marşrut ekranı" loading="lazy" width="1280" height="720">
+      <img class="reveal" src="/img/yhealth/report.jpg" alt="Həftəlik hesabat ekranı" loading="lazy" width="1280" height="720">
+      <img class="reveal" src="/img/yhealth/privacy.jpg" alt="Məxfilik və ehtiyat nüsxə ekranı" loading="lazy" width="1280" height="720">
+    </div>
+  </div>
+</section>
+<section class="d-section section-white">
+  <div class="wrap d-split">
+    <div><p class="eyebrow">Məxfilik</p><h2>Datan səndə qalır</h2></div>
+    <div><ul class="list"><li><span>Addım, marşrut, yuxu, çəki və su datası telefondan çıxmır.</span></li><li><span>İlk açılışda yalnız ad, soyad və yaşını könüllü paylaşa bilərsən — razılıq default olaraq söndürülüdür.</span></li><li><span>Razılığı istənilən vaxt geri götürə bilərsən; o zaman qeyd buluddan silinir.</span></li><li><span>Tətbiq Play Store-da olmadığı üçün quraşdırarkən Android “naməlum mənbə” xəbərdarlığı göstərə bilər.</span></li></ul></div>
+  </div>
+</section>
+
+
+<section class="d-section">
+  <div class="wrap d-split">
+    <div><p class="eyebrow">Texnologiyalar</p><h2>Nə ilə qurulub</h2></div>
+    <div><div class="tech"><span>Flutter</span><span>Dart</span><span>Provider</span><span>Drift (SQLite)</span><span>Kotlin</span><span>Health Connect</span><span>OpenStreetMap</span><span>Firebase (könüllü)</span></div></div>
+  </div>
+</section>
+
+<section class="d-section section-white">
+  <div class="wrap next">
+    <a href="/az-it-jobs"><small>← Əvvəlki</small><b>AZ IT Jobs</b></a>
+    <a href="/azscribe"><small>Növbəti →</small><b>AzScribe</b></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Marjan Development · Bakı, Azərbaycan</span>
+    <a href="/#startaplar">Bütün startaplar</a>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
