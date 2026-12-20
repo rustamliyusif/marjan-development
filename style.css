@@ -240,3 +240,8 @@ footer a:hover{color:var(--coral)}
 @media (max-width:720px){.next a:last-child{flex-direction:row}.next a:last-child span{align-items:flex-start}}
 .logo,.d-logo,.next a img{outline:1px solid var(--line);outline-offset:-1px}
 img[src*="logos/yhealth"]{border-radius:50%}
+.logo-link{display:inline-flex;border-radius:14px;transition:transform .2s}
+.logo-link:hover{transform:scale(1.06)}
+.logo-link:hover img{box-shadow:0 10px 22px -10px var(--shadow)}
+.d-hero .logo-link{border-radius:20px;margin-bottom:22px}
+.d-hero .logo-link .d-logo{margin-bottom:0}
