@@ -229,3 +229,14 @@ footer a:hover{color:var(--coral)}
   .d-section{padding:64px 0}
   .stat b{font-size:20px}
 }
+.logo-row{display:flex;align-items:center;gap:14px}
+.logo{width:52px;height:52px;border-radius:14px;object-fit:cover;box-shadow:0 6px 16px -8px var(--shadow)}
+.d-logo{width:80px;height:80px;border-radius:20px;object-fit:cover;margin-bottom:22px;box-shadow:0 12px 28px -14px var(--shadow)}
+.next a{flex-direction:row;align-items:center;gap:16px}
+.next a img{width:48px;height:48px;border-radius:12px;flex-shrink:0}
+.next a span{display:flex;flex-direction:column;gap:4px}
+.next a:last-child{flex-direction:row-reverse;justify-content:flex-start}
+.next a:last-child span{align-items:flex-end}
+@media (max-width:720px){.next a:last-child{flex-direction:row}.next a:last-child span{align-items:flex-start}}
+.logo,.d-logo,.next a img{outline:1px solid var(--line);outline-offset:-1px}
+img[src*="logos/yhealth"]{border-radius:50%}
