@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="az">
+<head>
+<meta charset="utf-8">
+<script>(function(d){d.className+=" js";var t;try{t=localStorage.getItem("theme")}catch(e){}if(!t)t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t)})(document.documentElement)</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Məhəllə Balı — Marjan Development</title>
+<meta name="description" content="Məhəllə Balı Bakı və Abşeronda istənilən ünvana açıq data (OpenStreetMap və peyk) əsasında 0–100 arası şəffaf məhəllə balı verir.">
+<meta name="theme-color" content="#F5F4F0" id="themeColor">
+<meta property="og:title" content="Məhəllə Balı — Marjan Development">
+<meta property="og:description" content="Məhəllə Balı Bakı və Abşeronda istənilən ünvana açıq data (OpenStreetMap və peyk) əsasında 0–100 arası şəffaf məhəllə balı verir.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/logo.png">
+<link rel="icon" href="/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Məzmuna keç</a>
+
+<header class="header" id="header">
+  <div class="wrap">
+    <a href="/" class="brand" aria-label="Marjan Development — ana səhifə">
+      <img src="/logo.png" alt="" width="40" height="32">
+      <span class="brand-text"><b>marjan</b><small>DEVELOPMENT</small></span>
+    </a>
+    <div class="actions">
+    <button class="icon-btn theme-btn" id="themeBtn" type="button" aria-label="Qaranlıq rejimə keç">
+      <svg class="sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+    </button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menyunu aç" aria-expanded="false" aria-controls="nav">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path id="menuIcon" d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    </div>
+    <nav class="nav" id="nav" aria-label="Əsas menyu">
+      <a href="/#startaplar">Startaplar</a>
+      <a href="/#haqqimizda">Haqqımızda</a>
+      <a href="/#elaqe" class="btn btn-coral">Əlaqə saxla</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="d-hero">
+  <div class="wrap">
+    <a class="crumb" href="/#startaplar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Bütün startaplar</a>
+    <div class="d-head"><span class="num">04</span><span class="badge live">Canlı · MVP</span></div>
+    <h1>Məhəllə Balı</h1>
+    <p class="tag">Bakıda istənilən ünvana 0–100 məhəllə balı</p>
+    <p class="lead">Ünvanı yaz və ya xəritədə bir nöqtə seç — Məhəllə Balı metroya, məktəbə, markete və parka piyada neçə dəqiqə olduğunu, küçənin nə qədər səs-küylü və yayda nə qədər isti olduğunu ölçür və hamısını bir bala çevirir.</p>
+    <div class="cta"><a href="https://mehelle-bali.vercel.app" class="btn btn-ink" target="_blank" rel="noopener">Sayta keç <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+    <div class="stats"><div class="stat"><b>0–100</b><span>Şəffaf, izahlı bal</span></div><div class="stat"><b>6 komponent</b><span>Nəqliyyatdan istiliyə</span></div><div class="stat"><b>6,893</b><span>Yaşayış hexagonu</span></div><div class="stat"><b>Bakı + Abşeron</b><span>Əhatə</span></div></div>
+  </div>
+</section>
+
+<section class="d-section">
+  <div class="wrap d-split">
+    <div><p class="eyebrow">Problem</p><h2>Elan əsas suallara cavab vermir.</h2></div>
+    <div class="prose"><p>Mənzil elanında adətən qiymət, otaq sayı və şəkillər olur. Ən vacib suallar isə cavabsız qalır: metroya piyada neçə dəqiqədir, məktəb, bağça və market haradadır, küçə səs-küylüdürmü, yayda nə qədər isti olur.</p><p>Elanlarda “metroya yaxın” və “infrastruktur var” yazılır, amma bunu ölçən yoxdur. Məhəllə Balı bu sualları <strong>açıq datadan ölçür</strong> və hər rəqəmin necə alındığını göstərir — mənzil seçimini hisslərdən rəqəmə keçirir.</p></div>
+  </div>
+</section>
+
+<section class="d-section section-white">
+  <div class="wrap">
+    <p class="eyebrow">Necə işləyir</p>
+    <h2 style="margin-top:12px">Xəritədən bala.</h2>
+    <div class="steps"><div class="step reveal"><b>Grid</b><span>Bakı və Abşeron Uber H3 hexagonlarına (~0.1 km²) bölünür, bal yalnız yaşayış ərazilərinə verilir və əvvəlcədən hesablanır.</span></div><div class="step reveal"><b>Piyada vaxtı</b><span>OSM piyada şəbəkəsi üzərində hər hexagondan metro, məktəb, market, park və digər obyektlərə qədər yol hesablanır.</span></div><div class="step reveal"><b>Bal və izah</b><span>6 komponent birləşdirilir, ən zəif iki komponent balı ayrıca aşağı çəkir. Hər rəqəmin izahı kartda görünür.</span></div></div>
+  </div>
+</section>
+
+<section class="d-section">
+  <div class="wrap">
+    <p class="eyebrow">Funksiyalar</p>
+    <h2 style="margin-top:12px">Şəffaf bal, hər detalı ilə.</h2>
+    <div class="features"><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h18l-7 8v6l-4 2v-8L3 5z"/></svg><b>Ünvan axtarışı</b><span>Ünvan, metro, məhəllə və ya obyekt adı ilə axtar, klaviatura ilə gəz.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3 3 6v15l6-3 6 3 6-3V3l-6 3-6-3zM9 3v15M15 6v15"/></svg><b>Hexagon xəritəsi</b><span>Bütün şəhərin balı xəritədə rəngli hexagonlarla görünür.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12zM12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/></svg><b>İzahlı bal kartı</b><span>“Metroya 10 dəq piyada”, “15 dəqiqədə 5 məktəb” kimi sətirlər və etibarlılıq səviyyəsi.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18M5 21h14M6 7h12M6 7l-3 7a3 3 0 0 0 6 0L6 7zM18 7l-3 7a3 3 0 0 0 6 0l-3-7z"/></svg><b>Çəki profilləri</b><span>Balanslı, Ailə, Avtomobilsiz, Sakit həyat — və ya slayderlərlə öz çəkilərin.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><b>Müqayisə</b><span>3 yerə qədər yan-yana müqayisə, hər komponentdə qalib və radar qrafik.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg><b>Paylaş və PNG</b><span>Bal kartını link kimi paylaş və ya şəkil kimi yüklə.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg><b>Peyk fonu</b><span>Xəritə ilə peyk görüntüsü arasında bir düymə ilə keçid.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5v14zM20 17v4H6.5"/></svg><b>Saxlanılanlar</b><span>Bəyəndiyin ünvanları adla saxla, sonra müqayisə et.</span></div><div class="feature reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 2h10a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zM11 18h2"/></svg><b>Mobil və oflayn</b><span>Mobil bottom sheet, işıqlı/qaranlıq tema, PWA və oflayn səhifə.</span></div></div>
+  </div>
+</section>
+
+<section class="d-section section-white">
+  <div class="wrap d-split">
+    <div><p class="eyebrow">Komponentlər</p><h2>Bal nədən ibarətdir</h2></div>
+    <div><ul class="list"><li><span><strong>Nəqliyyat · 25%</strong> — metro və avtobus dayanacağına piyada vaxt.</span></li><li><span><strong>Təhsil · 20%</strong> — məktəb və bağçaya vaxt, 15 dəqiqədə onların sayı.</span></li><li><span><strong>Gündəlik ehtiyac · 20%</strong> — market, aptek və poliklinika.</span></li><li><span><strong>Yaşıllıq · 15%</strong> — böyük parka vaxt və Sentinel-2 peyk yaşıllıq indeksi (NDVI).</span></li><li><span><strong>Səs-küy · 10%</strong> — magistral, əsas küçə və dəmiryoluna məsafə.</span></li><li><span><strong>İstilik · 10%</strong> — Landsat 8/9 peyk datası ilə yay səth temperaturu.</span></li></ul><p class="note">Yekun bal = 80% çəkili ortalama + 20% ən zəif iki komponentin ortalaması.</p></div>
+  </div>
+</section>
+<section class="d-section">
+  <div class="wrap">
+    <p class="eyebrow">Ekranlar</p>
+    <h2 style="margin-top:12px">Tətbiqdən görüntülər</h2>
+    <div class="gallery">
+      <img class="reveal" src="/img/mehelle-bali/desktop-light.jpg" alt="Məhəllə Balı: çəki slayderləri, hexagon xəritəsi və bal kartı, işıqlı tema" loading="lazy" width="1600" height="1000">
+      <img class="reveal" src="/img/mehelle-bali/desktop-dark.jpg" alt="Məhəllə Balı: qaranlıq tema" loading="lazy" width="1600" height="1000">
+    </div>
+  </div>
+</section>
+<section class="d-section section-white">
+  <div class="wrap d-split">
+    <div><p class="eyebrow">Data</p><h2>Açıq data, açıq hesablama</h2></div>
+    <div><ul class="list"><li><span>Mənbələr: OpenStreetMap, geoBoundaries, Copernicus Sentinel-2 və USGS Landsat 8/9.</span></li><li><span>Xarici geocoding servisi istifadə olunmur, yer adları lokal təyin edilir.</span></li><li><span>Şəxsi data toplanmır, ünvan sorğuları saxlanmır.</span></li><li><span>Bal OSM-in dolğunluğundan asılıdır, ona görə hər balın yanında etibarlılıq səviyyəsi var.</span></li><li><span>Səs-küy birbaşa ölçülmür, yollara məsafə ilə qiymətləndirilir; istilik hava deyil, səth temperaturudur.</span></li></ul></div>
+  </div>
+</section>
+
+
+<section class="d-section">
+  <div class="wrap d-split">
+    <div><p class="eyebrow">Texnologiyalar</p><h2>Nə ilə qurulub</h2></div>
+    <div><div class="tech"><span>Python</span><span>Uber H3</span><span>Pandas</span><span>FastAPI</span><span>Next.js</span><span>MapLibre GL</span><span>Sentinel-2</span><span>Landsat 8/9</span><span>OpenStreetMap</span><span>Render</span><span>Vercel</span></div></div>
+  </div>
+</section>
+
+<section class="d-section section-white">
+  <div class="wrap next">
+    <a href="/yhealth"><small>← Əvvəlki</small><b>YHealth</b></a>
+    <a href="/azscribe"><small>Növbəti →</small><b>AzScribe</b></a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Marjan Development · Bakı, Azərbaycan</span>
+    <a href="/#startaplar">Bütün startaplar</a>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
